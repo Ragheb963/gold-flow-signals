@@ -22,7 +22,7 @@ jobs:
         run: pip install requests
 
       - name: Avvia GOLD FLOW PRO
-        run: python main.py
+        run: python gold-flow-signals/main.py
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
